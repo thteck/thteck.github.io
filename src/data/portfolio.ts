@@ -4,6 +4,7 @@
   description: string;
   technologies: string[];
   github?: string;
+  githubLabel?: string;
   demo?: string;
   demoLabel?: string;
   featured?: boolean;
@@ -51,6 +52,23 @@ export const projects: Project[] = [
     github:
       "https://github.com/thteck/Intrinsic-Value-Calculation-of-Stocks-Using-Machine-Learning-in-Discounted-Cash-Flow",
     demo: "/demos/heatmap.html",
+    demoLabel: "View Screenshot",
+    featured: true,
+  },
+  {
+    title: "Multi-Agent Stock Trading Platform",
+    category: "Multi-Agent Systems · Finance",
+    description:
+      "A paper trading platform that scans weekly stock charts for swing trading signals, submits orders through Alpaca, and tracks open positions and trade history.",
+    technologies: [
+      "Python",
+      "Alpaca API",
+      "Technical Analysis",
+      "Paper Trading",
+    ],
+    github: "https://github.com/thteck/Architecting-AI-System",
+    githubLabel: "View Source Code (Private)",
+    demo: "/demos/multi-agent-stock-trading-platform.png",
     demoLabel: "View Screenshot",
     featured: true,
   },

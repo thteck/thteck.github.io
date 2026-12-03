@@ -241,11 +241,11 @@ function Projects() {
         subtitle="A selection of research, engineering, and AI projects."
       />
 
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, index) => (
           <article
             key={project.title}
-            className="glass-card flex flex-col p-7"
+            className="glass-card flex flex-col p-6 sm:p-7"
           >
             <div className="mb-8 flex items-start justify-between">
               <div className="rounded-xl bg-sky-400/10 p-3 text-sky-400">
@@ -261,7 +261,7 @@ function Projects() {
               {project.category}
             </p>
 
-            <h3 className="mt-3 text-2xl font-semibold text-white">
+            <h3 className="mt-3 text-2xl font-semibold text-balance text-white">
               {project.title}
             </h3>
 
@@ -289,7 +289,7 @@ function Projects() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 font-medium text-sky-400 hover:text-sky-300"
                 >
-                  View Source Code
+                  {project.githubLabel ?? "View Source Code"}
                   <ArrowUpRight size={17} />
                 </a>
               )}
