@@ -241,7 +241,7 @@ function Projects() {
         subtitle="A selection of research, engineering, and AI projects."
       />
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2">
         {projects.map((project, index) => (
           <article
             key={project.title}
