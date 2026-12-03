@@ -289,7 +289,7 @@ function Projects() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 font-medium text-sky-400 hover:text-sky-300"
                 >
-                  {project.githubLabel ?? "View Source Code"}
+                  View Source Code
                   <ArrowUpRight size={17} />
                 </a>
               )}

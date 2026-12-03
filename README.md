@@ -14,7 +14,7 @@ I'm especially interested in how software can help people make decisions. In my 
 - **S&P 500 Intrinsic Value Screener** uses machine learning to forecast financial results and discounted cash flow analysis to estimate what each stock is worth. [Explore the heatmap](https://thteck.github.io/demos/heatmap.html)
 - **Multi-Agent Stock Trading Platform** scans weekly stock charts for swing trading signals, submits paper orders through Alpaca and tracks open positions and trade history. [View screenshot](public/demos/multi-agent-stock-trading-platform.png)
 
-You can find source links in the [projects section of my portfolio](https://thteck.github.io/#projects). The trading platform repository is private.
+You can find source links in the [projects section of my portfolio](https://thteck.github.io/#projects).
 
 ## About this site
 

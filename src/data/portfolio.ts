@@ -4,7 +4,6 @@
   description: string;
   technologies: string[];
   github?: string;
-  githubLabel?: string;
   demo?: string;
   demoLabel?: string;
   featured?: boolean;
@@ -67,7 +66,6 @@ export const projects: Project[] = [
       "Paper Trading",
     ],
     github: "https://github.com/thteck/Architecting-AI-System",
-    githubLabel: "View Source Code (Private)",
     demo: "/demos/multi-agent-stock-trading-platform.png",
     demoLabel: "View Screenshot",
     featured: true,
