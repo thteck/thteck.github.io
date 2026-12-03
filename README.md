@@ -1,32 +1,28 @@
-# React + TypeScript + Vite
+# Hi, I'm Tey Hao Teck
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+[Portfolio](https://thteck.github.io) · [LinkedIn](https://www.linkedin.com/in/thteck/) · [GitHub](https://github.com/thteck)
 
-Currently, two official plugins are available:
+I'm an IT Officer at **Boys' Town Singapore**, where I build and support the applications my colleagues use. I connect Salesforce with other systems, automate routine workflows and help maintain our cloud services and IT infrastructure.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Alongside my work, I'm pursuing a **Master of Technology in AI Systems** at the National University of Singapore (NUS-ISS). I graduated from the University of London with **First Class Honours** in Computer Science, specialising in Machine Learning and Artificial Intelligence.
 
-## React Compiler
+I'm especially interested in how software can help people make decisions. In my own projects, I use Python to explore questions like how a financial forecast affects a stock's estimated value and when a trading rule would trigger an order.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Selected projects
 
-## Expanding the Oxlint configuration
+- **Options Strategy Recommendation & Optimisation** uses rules to recommend options strategies and a genetic algorithm to optimise them. [View screenshot](public/demos/options-strategy.png)
+- **S&P 500 Intrinsic Value Screener** uses machine learning to forecast financial results and discounted cash flow analysis to estimate what each stock is worth. [Explore the heatmap](https://thteck.github.io/demos/heatmap.html)
+- **Multi-Agent Stock Trading Platform** scans weekly stock charts for swing trading signals, submits paper orders through Alpaca and tracks open positions and trade history. [View screenshot](public/demos/multi-agent-stock-trading-platform.png)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+You can find source links in the [projects section of my portfolio](https://thteck.github.io/#projects). The trading platform repository is private.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## About this site
+
+I built this portfolio with React, TypeScript, Vite and Tailwind CSS. GitHub Actions builds and deploys it to GitHub Pages.
+
+To run the site locally, install the dependencies and start the development server.
+
+```sh
+npm ci
+npm run dev
 ```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
