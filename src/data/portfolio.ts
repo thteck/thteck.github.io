@@ -65,7 +65,7 @@ export const projects: Project[] = [
       "Technical Analysis",
       "Paper Trading",
     ],
-    github: "https://github.com/thteck/Architecting-AI-System",
+    github: "https://github.com/thteck/Multi-Agent-Stock-Trading-Platform",
     demo: "/demos/multi-agent-stock-trading-platform.png",
     demoLabel: "View Screenshot",
     featured: true,
